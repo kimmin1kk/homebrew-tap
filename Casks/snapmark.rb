@@ -1,6 +1,6 @@
 cask "snapmark" do
-  version "0.17.0"
-  sha256 "23c528f89477d767a1ff54a8f6939aee692a440f62b978584cd60140f35d815e"
+  version "0.18.0"
+  sha256 "04112e7d61151c96d4c13c48bb2c1283ac6554bb2dac1c943d71625ca965d34a"
 
   url "https://github.com/kimmin1kk/snapmark/releases/download/v#{version}/Snapmark-#{version}.zip"
   name "Snapmark"
